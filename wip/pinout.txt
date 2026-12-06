@@ -1,0 +1,54 @@
+PMOD PINOUT
+
+SIDE VIEW
+
+  ───────║║───┐
+  ───────║║─┐ │
+         ═════════════════════════ PCB
+            ╵ ╵
+
+LOOKING AT THE PINS
+
+  1  2  3  4  5  6
+  7  8  9 10 11 12
+
+PIN  |  SIGNAL
+--------------
+ 1      SS
+ 2      MOSI
+ 3      MISO
+ 4      SCLK
+ 5,11   GND
+ 6,12   +3.3V
+ 7      DRDY (active low = data available)
+ 8-10   No connection
+
+
+
+ESP32S3 Devkit module pinout
+top view
+
+        WIFI
++3.3V           GND
++3.3V           43
+ RST            44
+  4              1
+  5              2
+  6  DIR  motor 42
+  7  STEP motor 41
+ 15  TX   motor 40
+ 16  RX   motor 39
+ 17  EN   motor 38
+ 18  SDA  disp  37
+  8  SCL  disp  36
+  3  KEY   knob 35
+ 46  ENC_B knob 0
+  9  ENC_A knob 45
+ 10  CS    pt10 48
+ 11  MOSI  pt10 47
+ 12  SCK   pt10 21
+ 13  MISO  pt10 20
+ 14             19
+ +5V            GND
+ GND            GND
+      USB  USB
