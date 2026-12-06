@@ -2,9 +2,15 @@
 
 Example code for Model Prediction Control
 of a heater with second order parameters
-that have linear dependence on process y value.
+with delay (SOPDT).
+
+SOPDT parameters have linear dependence on
+temperature.
 
 Process x value is time in minutes.
+Process y value is temperature in °C.
+
+# Results
 
 Model shows very good precision, stability and
 tolerance when MPC parameters are guessed
@@ -15,11 +21,12 @@ Code plots process y value, target y value,
 difference between process and target y
 and the heater power.
 
-When matplotlib is removed code works on
-esp32s3 micropython at a rate of 1 step every
-6 seconds which is acceptable for real time
-control.
-
 Code is only tested "dry" as a simulation.
 It has not yet been tested on any real plant.
-# esp32mpc
+
+# Micropython
+
+When matplotlib is removed, code works on
+esp32s3 micropython. It exectues at a rate of
+1 step every 6 seconds which can be acceptable
+for real time control.
