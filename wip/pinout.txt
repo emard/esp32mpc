@@ -28,27 +28,45 @@ PIN  |  SIGNAL
 ESP32S3 Devkit module pinout
 top view
 
-        WIFI
-+3.3V           GND
-+3.3V           43
- RST            44
-  4              1
-  5              2
-  6  DIR  motor 42
-  7  STEP motor 41
- 15  TX   motor 40
- 16  RX   motor 39
- 17  EN   motor 38
- 18  SDA  disp  37
-  8  SCL  disp  36
-  3  KEY   knob 35
- 46  ENC_B knob 0
-  9  ENC_A knob 45
- 10  CS    pt10 48
- 11  MOSI  pt10 47
- 12  SCK   pt10 21
- 13  MISO  pt10 20
- 14             19
- +5V            GND
- GND            GND
-      USB  USB
+     ┌───────────────┐
+     │     WIFI      │
+  ┌─────────────────────┐
+  │ +3.3V           GND │
+  │ +3.3V           43  │
+  │  RST            44  │
+  │   4              1  │
+  │   5              2  │
+  │   6  DIR  motor 42  │
+  │   7  STEP motor 41  │
+  │  15  TX   motor 40  │
+  │  16  RX   motor 39  │
+  │  17  EN   motor 38  │
+  │  18  SDA  disp  37  │
+  │   8  SCL  disp  36  │
+  │   3  KEY   knob 35  │
+  │  46  ENC_B knob 0   │
+  │   9  ENC_A knob 45  │
+  │  10  CS    pt10 48  │
+  │  11  MOSI  pt10 47  │
+  │  12  SCK   pt10 21  │
+  │  13  MISO  pt10 20  │
+  │  14             19  │
+  │  +5V            GND │
+  │  GND            GND │
+  └─────────────────────┘
+          USB  USB
+
+
+TMC2209 step motor controller module
+
+             "O" = potentiometer
+   ┌──────────────────┐
+   │ EN       O  VMOT │  +5..28V ext power
+   │ MS1         GND  │  ext power
+   │ MS2         2B   │  coil2-
+   │ SPREAD      2A   │  coil2+
+   │ RX          1A   │  coil1+
+   │ TX          1B   │  coil1-
+   │ STEP        +3.3V│  esp32
+   │ DIR         GND  │  esp32
+   └──────────────────┘
