@@ -23,13 +23,19 @@ def eval_param(spec, y_val, min_val=None):
 def clamp(val, lo, hi):
     return lo if val < lo else (hi if val > hi else val)
 
-
+# In the MPC simulation script, x1 is the
+# internal intermediate state
+# (the first-order lag state between the control
+# input u and the measured output y) of the
+# Second-Order Plus Dead Time (SOPDT) model.
 def sopdt_step(x1, y, u_val, K_spec, tau1_spec, tau2_spec, dt):
     """Advance one forward Euler step of the SOPDT plant fed directly with u_val."""
     K_cur = eval_param(K_spec, y)
     tau1_cur = eval_param(tau1_spec, y, min_val=1e-4)
     tau2_cur = eval_param(tau2_spec, y, min_val=1e-4)
+    # Stage 1 (x1): Integrates the input signal u_val scaled by the y-dependent gain K_cur with time constant tau1_cur
     x1_next = x1 + dt * (-(x1 - K_cur * u_val) / tau1_cur)
+    # Stage 2 (y): Integrates x1 into the final output y with time constant tau2_cur:
     y_next = y + dt * (-(y - x1) / tau2_cur)
     return x1_next, y_next
 
