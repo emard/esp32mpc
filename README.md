@@ -5,6 +5,10 @@ Model Predictive Control
 of a heater with second order parameters
 with delay (SOPDT).
 
+"wip" is work-in-progress directory to
+make up whole controller together. Currently
+few pieces are collected but not the real thing...
+
 SOPDT parameters have linear dependence on
 temperature.
 
