@@ -162,13 +162,15 @@ def simulate_mpc_linear_rise():
     K_mpc = (-0.005, 2.0)     # K_mpc(y) = -0.005*y + 2.0
     tau1_mpc = (-0.02, 5.0)   # tau1_mpc(y) = -0.02*y + 5.0
     tau2_mpc = (-0.01, 3.0)   # tau2_mpc(y) = -0.01*y + 3.0
-    delay_mpc = (-0.01, 2.0) # delay_mpc(y) = -0.011*y + 2.0
+    delay_mpc = (-0.01, 2.0)  # delay_mpc(y) = -0.01*y + 2.0
 
     # Plant simulation parameter specs (true plant)
     K_plant = (-0.004, 2.1)     # K_plant(y) = -0.004*y + 2.1
     tau1_plant = (-0.025, 4.9)  # tau1_plant(y) = -0.025*y + 4.9
     tau2_plant = (-0.009, 3.1)  # tau2_plant(y) = -0.009*y + 3.1
-    delay_plant = (-0.011, 2.1) # delay_plant(y) = -0.010*y + 2.1
+    delay_plant = (-0.011, 2.1) # delay_plant(y) = -0.011*y + 2.1
+
+    # heater power at start
     u0 = 0.0
 
     # Linear rise reference: starts at t=5 min with slope 5.0 units/min, capped at 100.0
