@@ -7,7 +7,7 @@ with delay (SOPDT).
 SOPDT parameters have linear dependence on
 temperature.
 
-Process x value is time in minutes.
+Process t value is time in minutes.
 Process y value is temperature in °C.
 
 # Results
