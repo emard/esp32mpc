@@ -16,6 +16,10 @@ display_cs_pin=const(-1)
 encoder_a_pin=const(9)
 encoder_b_pin=const(46)
 
-stir_step_pin=const(3)
+stir_dir_pin=const(6)
+stir_step_pin=const(7)
+stir_tx_pin=const(16)
+stir_rx_pin=const(17)
+stir_en_pin=const(15)
 
 colorled=const(38)

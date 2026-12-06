@@ -38,9 +38,9 @@ top view
   │   5              2  │
   │   6  DIR  motor 42  │
   │   7  STEP motor 41  │
-  │  15  TX   motor 40  │
-  │  16  RX   motor 39  │
-  │  17  EN   motor 38  │
+  │  15  EN   motor 40  │
+  │  16  TX   motor 39  │
+  │  17  RX   motor 38  │
   │  18  SDA  disp  37  │
   │   8  SCL  disp  36  │
   │   3  KEY   knob 35  │
