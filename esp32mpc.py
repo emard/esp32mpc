@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# MPC control example
+# MPC Model Predictive Control example
 # micropython friendly
 # it runs in esp32s3 micropython without matplotlib
 # takes max 6 seconds per step

@@ -1,6 +1,7 @@
-# ESP32 MPC Model Prediction Control
+# ESP32 MPC Model Predictive Control
 
-Example code for Model Prediction Control
+"esp32mpc.py" is example code for
+Model Predictive Control
 of a heater with second order parameters
 with delay (SOPDT).
 
